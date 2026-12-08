@@ -1,6 +1,6 @@
 ---
 name: uitjesbot
-description: Persoonlijke uitjesbot. Leert je smaak kennen (Spotify, Letterboxd, Goodreads of zelf invullen), zoekt op jouw vaste momenten uitjes in de buurt en waarschuwt als de kaartverkoop start voor artiesten die je veel luistert. Gebruik bij "uitjesbot", "zoek een uitje", "wat is er leuk dit weekend", "uitjes instellen", "kaartverkoop", of als een geplande uitjesronde draait.
+description: Persoonlijke uitjesbot. Leert je smaak kennen (Spotify, SoundCloud, Letterboxd, Goodreads of zelf invullen), zoekt op jouw vaste momenten uitjes in de buurt en waarschuwt als de kaartverkoop start voor artiesten die je veel luistert. Gebruik bij "uitjesbot", "zoek een uitje", "wat is er leuk dit weekend", "uitjes instellen", "kaartverkoop", of als een geplande uitjesronde draait.
 ---
 
 # Uitjesbot
@@ -34,6 +34,7 @@ Vraag één onderwerp tegelijk, niet alles in één bericht. Leg bij elke stap k
 **a. Smaak.** Vraag welke van deze bronnen de gebruiker wil gebruiken. Hoe je elke bron leest staat in `references/bronnen.md`.
 - **Spotify**: via de Spotify-koppeling in Claude. Staat die nog niet aan, leg uit dat het kan via Settings > Connectors > Spotify, en ga intussen verder met de andere bronnen.
 - **Films**: Letterboxd-gebruikersnaam; lees het hele profiel via Claude in Chrome. Zonder Chrome: de RSS-feed (laatste 50 films), de export (zip) of een zelfgemaakt lijstje.
+- **SoundCloud**: SoundCloud-naam; lees wie iemand volgt en wat iemand liket via Claude in Chrome. Anders zelf dj's en labels noemen.
 - **Boeken**: eerst het Goodreads-profiel lezen via Claude in Chrome (leg uit hoe je die aanzet). Lukt dat niet: de Goodreads-export laten delen (csv of zip). En anders een zelfgemaakt lijstje met boeken en schrijvers.
 - **Zelf vertellen**: wat doe je graag, waar ga je nooit heen, wat was het laatste leuke uitje.
 

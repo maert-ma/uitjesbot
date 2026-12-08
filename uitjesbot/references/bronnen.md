@@ -41,7 +41,12 @@ Daar zoek je bij: boekpresentaties, schrijversavonden, literaire festivals, lezi
 
 ## SoundCloud
 
-Kan Claude niet automatisch lezen. Vraag welke dj's, labels of feestjes de gebruiker volgt.
+Gewoon ophalen lukt niet (de pagina laadt alleen in een browser). Probeer het in deze volgorde:
+
+1. **Eerst via Claude in Chrome.** Vraag de SoundCloud-naam (het stuk na `soundcloud.com/`). Open `https://soundcloud.com/<naam>/following` (wie de gebruiker volgt) en `https://soundcloud.com/<naam>/likes` (gelikete tracks, met de artiest erbij). Scroll een paar keer zodat er meer laadt. Zet de artiesten, dj's en labels in `muziek.csv` met bron "SoundCloud". Is het profiel privé of leeg: vraag de gebruiker in te loggen in Chrome. De ingebouwde browser van de Claude-app werkt op dezelfde manier.
+2. **Anders zelf noemen.** Vraag welke dj's, labels of feestjes de gebruiker volgt.
+
+Daar zoek je bij: clubnachten, dj-sets, label-avonden, kleine festivals.
 
 ## Last.fm (voor wie scrobbelt)
 
