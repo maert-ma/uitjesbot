@@ -32,3 +32,7 @@ Geen Chrome of Goodreads? Je kan ook de export van Goodreads of Letterboxd uploa
 ## Privacy
 
 Alles blijft in je eigen Claude. De bot koopt nooit zelf kaartjes, vult nooit betaal- of inloggegevens in en zet niets in je agenda zonder dat je erom vraagt.
+
+---
+
+Gemaakt door Maartje Daems ([maartjedaems.nl](https://maartjedaems.nl)).
