@@ -4,7 +4,7 @@ Getest in december 2026. Lukt iets niet meer, zeg dat de gebruiker en val terug 
 
 ## Spotify (Spotify-koppeling in Claude)
 
-De gebruiker zet zelf de Spotify-koppeling aan in Claude (Instellingen > Koppelingen > Spotify). Daarna gebruik je de zoektool van Spotify. Die werkt met gewone zinnen.
+De gebruiker zet zelf de Spotify-koppeling aan in Claude (Settings > Connectors > Spotify). Daarna gebruik je de zoektool van Spotify. Die werkt met gewone zinnen.
 
 Wat goed werkt:
 - **Gevolgde artiesten**: zoek met "artiesten die ik volg" (geeft er tot 20 per keer; vraag zo nodig nog eens met "meer artiesten die ik volg").

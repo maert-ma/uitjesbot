@@ -32,7 +32,7 @@ Zoek bij elke ronde eerst het profiel op die plekken. Vind je het nergens, vraag
 Vraag één onderwerp tegelijk, niet alles in één bericht. Leg bij elke stap kort uit waarom je het vraagt. Alles is optioneel, behalve woonplaats.
 
 **a. Smaak.** Vraag welke van deze bronnen de gebruiker wil gebruiken. Hoe je elke bron leest staat in `references/bronnen.md`.
-- **Spotify**: via de Spotify-koppeling in Claude. Staat die nog niet aan, leg uit dat het kan via Instellingen > Koppelingen (Connectors) > Spotify, en ga intussen verder met de andere bronnen.
+- **Spotify**: via de Spotify-koppeling in Claude. Staat die nog niet aan, leg uit dat het kan via Settings > Connectors > Spotify, en ga intussen verder met de andere bronnen.
 - **Films**: Letterboxd-gebruikersnaam; lees het hele profiel via Claude in Chrome. Zonder Chrome: de RSS-feed (laatste 50 films), de export (zip) of een zelfgemaakt lijstje.
 - **Boeken**: eerst het Goodreads-profiel lezen via Claude in Chrome (leg uit hoe je die aanzet). Lukt dat niet: de Goodreads-export laten delen (csv of zip). En anders een zelfgemaakt lijstje met boeken en schrijvers.
 - **Zelf vertellen**: wat doe je graag, waar ga je nooit heen, wat was het laatste leuke uitje.
